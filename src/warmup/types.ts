@@ -7,3 +7,7 @@ export interface CompleteAddress extends Address {
 }
 
 export type MoreCompleteAddress = CompleteAddress & { city: string };
+
+type Status = 'active' | 'inactive' | 'pending';
+
+export const status: Status = 'active';
